@@ -2,8 +2,7 @@ cask "qucs-s@nightly" do
     version "26.1.99"
     sha256 :no_check
   
-    url "https://github.com/ra3xdh/qucs_s/releases/download/continuous_build/Qucs-S-#{version}-macOS.dmg",
-        verified: "github.com/ra3xdh/qucs_s/"
+    url "https://github.com/ra3xdh/qucs_s/releases/download/continuous_build/Qucs-S-#{version}-macOS.dmg"
     name "Qucs-S"
     desc "Quite Universal Circuit Simulator with SPICE"
     homepage "https://ra3xdh.github.io/"
