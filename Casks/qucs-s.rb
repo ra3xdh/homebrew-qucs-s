@@ -2,8 +2,7 @@ cask "qucs-s" do
     version "26.1.0"
     sha256 "6fedcee5e6e837d83f421362ae428523ddf6b3896d7f1dff7d208bd6bf4bd982"
     
-    url "https://github.com/ra3xdh/qucs_s/releases/download/#{version}/Qucs-S-#{version}-macOS.dmg",
-        verified: "github.com/ra3xdh/qucs_s/"
+    url "https://github.com/ra3xdh/qucs_s/releases/download/#{version}/Qucs-S-#{version}-macOS.dmg"
     name "Qucs-S"
     desc "Quite Universal Circuit Simulator with SPICE"
     homepage "https://ra3xdh.github.io/"
